@@ -1,0 +1,21 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Output / Exported Data
+bakery_cleaned.csv
+association_rules.csv
+
+
+# VS Code / IDE
+.vscode/
+
+# Ignore raw dataset (optional - uncomment if the file is too large for GitHub)
+# Bakery sales.csv
